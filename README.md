@@ -113,7 +113,7 @@ The reported metrics come from one random 80/20 hold-out split. The notebook pas
 
 # Repository Contents
 
-- `House_Price_Prediction.ipynb` - documented notebook containing the full pipeline (EDA, feature engineering, training, evaluation, and feature importance) with saved outputs.
+- `analysis.ipynb` - documented notebook containing the full pipeline (EDA, feature engineering, training, evaluation, and feature importance) with saved outputs.
 - `kc_house_data.csv` - King County house sales dataset (21,613 rows).
 - `README.md` - project overview and summary of findings.
 
